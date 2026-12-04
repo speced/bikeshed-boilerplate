@@ -11,21 +11,27 @@
 <body class="h-entry">
 <div data-fill-with="cg-header"></div>
 
-<!-- Which group this is. Bikeshed knows a group's shortname but not its name,
-     so this is the one group-specific thing a folder must supply; it is moved
-     into the header box by its boilerplate= attribute. -->
-<div boilerplate="cg-incubator">
-  <dl class="grid">
-    <dt>Incubation by:</dt>
-    <dd><a href="https://www.w3.org/community/">a W3C Community Group</a></dd>
-  </dl>
-</div>
+<!-- Which group this is. Bikeshed knows a group's shortname but not its name
+     or its home page, so these three blocks are what a folder must supply;
+     each is moved into place by its boilerplate= attribute. -->
+<dl boilerplate="cg-incubator">
+  <dt>Incubation by:</dt>
+  <dd><a href="https://www.w3.org/community/">a W3C Community Group</a></dd>
+</dl>
+
+<span boilerplate="cg-group-link"><a href="https://www.w3.org/community/">a W3C Community Group</a></span>
+
+<dl boilerplate="cg-join">
+  <dd><a href="https://www.w3.org/community/">Learn about W3C Community Groups</a></dd>
+</dl>
 
 <div class="p-summary" data-fill-with="abstract"></div>
 <div data-fill-with="at-risk"></div>
 
-<h2 class='no-num no-toc no-ref' id='status'>Status of this document</h2>
+<section class="introductory" id="sotd">
+<h2 class='no-num no-toc no-ref' id='status'>Status of This Document</h2>
 <div data-fill-with="status"></div>
+</section>
 
 <nav data-fill-with="table-of-contents" id="toc"></nav>
 <main>

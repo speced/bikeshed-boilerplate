@@ -3,10 +3,11 @@
 <p>There are many ways to support this W3C Community Group incubation.</p>
 <dl>
   <dt id="cg-providing-feedback">Provide feedback and express support</dt>
-  <dd><a href="[REPOSITORYURL]">[REPOSITORY]</a></dd>
+  <dd><a href="[CG-ISSUES-URL]">GitHub</a></dd>
   <dt id="cg-join-group">Join the group</dt>
-  <dd><a href="https://www.w3.org/community/">Learn about W3C Community Groups</a></dd>
+  <div data-fill-with="cg-join"></div>
 </dl>
+<p>Learn more <a href="https://www.w3.org/community/">about W3C Community Groups</a>.</p>
 </section>
 <section class="box box--head introductory">
 <h2 class="no-num no-ref" id="usage-guidance">Usage guidance</h2>

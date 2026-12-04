@@ -1,7 +1,7 @@
 <div class="box box--head">
   <h1 id="title" class="p-name no-ref">[TITLE]</h1>
 
-  <div data-fill-with="cg-incubator"></div>
+  <dl class="grid" data-fill-with="cg-incubator"></dl>
 
   <div class="box box--information" id="top-status-block">
     <h2 class="no-num no-toc no-ref" id="cg-snapshot-notice">This is a <a href="https://github.com/w3c/cg-program/blob/main/beta-2026/w3c-programs.md#living-specification-v-snapshot">snapshot</a> of an incubation</h2>
@@ -25,7 +25,7 @@
   <div data-fill-with="warning"></div>
   <p class="copyright">
     <a href="https://www.w3.org/policies/#copyright">Copyright</a> &copy; [YEAR] the Contributors to the
-    [TITLE] Specification, published under the
+    [TITLE] Specification, published by the <span data-fill-with="cg-group-link"></span> under the
     <a href="https://www.w3.org/community/about/agreements/fsa/">W3C Community Final Specification Agreement (FSA)</a>.
     A human-readable <a href="https://www.w3.org/community/about/agreements/fsa-deed/">summary</a> is available.
   </p>

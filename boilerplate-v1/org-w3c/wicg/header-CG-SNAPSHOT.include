@@ -11,18 +11,25 @@
 <body class="h-entry">
 <div data-fill-with="cg-header"></div>
 
-<div boilerplate="cg-incubator">
-  <dl class="grid">
-    <dt>Incubation by:</dt>
-    <dd><a href="https://www.w3.org/community/wicg/">Web Platform Incubator Community Group</a></dd>
-  </dl>
-</div>
+<dl boilerplate="cg-incubator">
+  <dt>Incubation by:</dt>
+  <dd><a href="https://www.w3.org/groups/cg/wicg">Web Platform Incubator Community Group</a></dd>
+</dl>
+
+<span boilerplate="cg-group-link"><a href="https://www.w3.org/groups/cg/wicg">W3C Web Platform Incubator Community Group</a></span>
+
+<dl boilerplate="cg-join">
+  <dd><a href="https://www.w3.org/groups/cg/wicg">Learn about the W3C Web Platform Incubator Community Group</a></dd>
+  <dd><a href="https://www.w3.org/community/wicg/join">Join the group</a></dd>
+</dl>
 
 <div class="p-summary" data-fill-with="abstract"></div>
 <div data-fill-with="at-risk"></div>
 
-<h2 class='no-num no-toc no-ref' id='status'>Status of this document</h2>
+<section class="introductory" id="sotd">
+<h2 class='no-num no-toc no-ref' id='status'>Status of This Document</h2>
 <div data-fill-with="status"></div>
+</section>
 
 <nav data-fill-with="table-of-contents" id="toc"></nav>
 <main>
