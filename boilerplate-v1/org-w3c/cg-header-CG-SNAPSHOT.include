@@ -21,11 +21,11 @@
     </ul>
   </div>
 
-  <div data-fill-with="spec-metadata"></div>
-  <div data-fill-with="warning"></div>
+  <div data-replace-with="spec-metadata"></div>
+  <div data-replace-with="warning"></div>
   <p class="copyright">
     <a href="https://www.w3.org/policies/#copyright">Copyright</a> &copy; [YEAR] the Contributors to the
-    [TITLE] Specification, published by the <span data-fill-with="cg-group-link"></span> under the
+    [TITLE] Specification, published by the <span data-replace-with="cg-group-link"></span> under the
     <a href="https://www.w3.org/community/about/agreements/fsa/">W3C Community Final Specification Agreement (FSA)</a>.
     A human-readable <a href="https://www.w3.org/community/about/agreements/fsa-deed/">summary</a> is available.
   </p>

@@ -58,6 +58,6 @@
 
 </div>
 
-<div data-fill-with="cg-foot"></div>
+<div data-replace-with="cg-foot"></div>
 </body>
 </html>

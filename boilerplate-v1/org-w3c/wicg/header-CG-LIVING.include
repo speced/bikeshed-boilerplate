@@ -9,7 +9,7 @@
   <meta name="cg-spec-maturity" content="[CG-MATURITY]">
 </head>
 <body class="h-entry">
-<div data-fill-with="cg-header"></div>
+<div data-replace-with="cg-header"></div>
 
 <dl boilerplate="cg-incubator">
   <dt>Incubation by:</dt>

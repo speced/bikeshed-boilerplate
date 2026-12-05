@@ -2,10 +2,10 @@
 <h2 class="no-num no-ref" id="cg-get-involved">Get involved</h2>
 <p>There are many ways to support this W3C Community Group incubation.</p>
 <dl>
-  <dt id="cg-providing-feedback">Provide feedback and express support</dt>
-  <dd><a href="[CG-ISSUES-URL]">GitHub</a></dd>
+  <dt id="cg-providing-feedback" include-if="text macro: CG-ISSUES-URL">Provide feedback and express support</dt>
+  <dd include-if="text macro: CG-ISSUES-URL"><a href="[CG-ISSUES-URL?]">GitHub</a></dd>
   <dt id="cg-join-group">Join the group</dt>
-  <div data-fill-with="cg-join"></div>
+  <div data-replace-with="cg-join"></div>
 </dl>
 <p>Learn more <a href="https://www.w3.org/community/">about W3C Community Groups</a>.</p>
 </section>

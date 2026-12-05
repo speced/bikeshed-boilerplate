@@ -9,7 +9,7 @@
   <meta name="cg-spec-maturity" content="[CG-MATURITY]">
 </head>
 <body class="h-entry">
-<div data-fill-with="cg-header"></div>
+<div data-replace-with="cg-header"></div>
 
 <!-- Which group this is. Bikeshed knows a group's shortname but not its name
      or its home page, so these three blocks are what a folder must supply;
