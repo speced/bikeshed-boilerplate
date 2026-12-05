@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-cg-metadata="static">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>[TITLE]</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="cg-spec-type" content="living">
+  <meta name="cg-spec-shortname" content="[SHORTNAME]">
+  <meta name="cg-spec-maturity" content="[CG-MATURITY]">
+</head>
+<body class="h-entry">
+<div data-replace-with="cg-header"></div>
+
+<!-- Which group this is. Bikeshed knows a group's shortname but not its name
+     or its home page, so these three blocks are what a folder must supply;
+     each is moved into place by its boilerplate= attribute. -->
+<dl boilerplate="cg-incubator">
+  <dt>Incubation by:</dt>
+  <dd><a href="https://www.w3.org/community/">a W3C Community Group</a></dd>
+</dl>
+
+<span boilerplate="cg-group-link"><a href="https://www.w3.org/community/">a W3C Community Group</a></span>
+
+<dl boilerplate="cg-join">
+  <dd><a href="https://www.w3.org/community/">Learn about W3C Community Groups</a></dd>
+</dl>
+
+<div class="p-summary" data-fill-with="abstract"></div>
+<div data-fill-with="at-risk"></div>
+
+<section class="introductory" id="sotd">
+<h2 class='no-num no-toc no-ref' id='status'>Status of This Document</h2>
+<div data-fill-with="status"></div>
+</section>
+
+<nav data-fill-with="table-of-contents" id="toc"></nav>
+<main>
