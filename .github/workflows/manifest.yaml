@@ -5,19 +5,52 @@ on:
     branches: [ main ]
   workflow_dispatch: {}
 
+concurrency:
+  group: update-manifest
+  cancel-in-progress: false
+
 jobs:
   update-manifest:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-python@v5
+    - uses: actions/checkout@v7
+    - uses: actions/setup-python@v7
       with:
         python-version: '3.12'
-    - name: Install dependencies
+    - name: Install kdl parser
+      run: pip install kdl-py==1.5.1
+    - name: Generate manifests for active channels
+      shell: bash
       run: |
-        pip install bikeshed
-    - name: Generate new manifest
-      run: python .github/workflows/manifest/manifest.py
+        python - <<'PY'
+        import os
+        import subprocess
+        import sys
+        from pathlib import Path
+
+        import kdl
+
+        doc = kdl.parse(Path("channels.kdl").read_text(encoding="utf-8"), kdl.ParseConfig(version=2))
+        temp_root = Path(os.environ["RUNNER_TEMP"])
+        for idx, ch in enumerate(doc.getAll("channel")):
+            venv_dir = temp_root / f"bikeshed-venv-{idx}"
+            subprocess.run([sys.executable, "-m", "venv", str(venv_dir)], check=True)
+            venv_python = str(venv_dir / "bin" / "python")
+            subprocess.run([venv_python, "-m", "pip", "install", ch("package")], check=True)
+            subprocess.run(
+                [
+                    venv_python,
+                    ".github/workflows/manifest/manifest.py",
+                    "--dir",
+                    ch(0),
+                    "--manifest",
+                    ch("manifest"),
+                    "--expected-version",
+                    str(ch("version")),
+                ],
+                check=True,
+            )
+        PY
     - name: Commit manifest back
       uses: peter-evans/create-pull-request@v5
       with:

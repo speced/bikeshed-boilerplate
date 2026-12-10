@@ -41,8 +41,15 @@ Install it locally from `pipx` and put the spec into a file.)
 ## When Are Boilerplates Available?
 
 After a boilerplate change has been merged,
-a PR will be automatically created with the appropriate changes to the `manifest-v1.kdl` file.
-(This can be done manually by running [`.github/workflows/manifest/manifest.py`](https://github.com/speced/bikeshed-boilerplate/tree/main/.github/workflows/manifest).)
+a PR will be automatically created with the appropriate manifest updates for every active channel listed in `channels.kdl`
+(currently `boilerplate-v1/` → `manifest-v1.kdl`, pinned to its matching Bikeshed release and expected manifest version).
+(This can be done manually by running [`.github/workflows/manifest/manifest.py`](https://github.com/speced/bikeshed-boilerplate/tree/main/.github/workflows/manifest)
+with `--dir`, `--manifest`, and `--expected-version`.)
+
+When introducing an incompatible boilerplate layout, create a sibling `boilerplate-vN/` folder,
+add a `channel` node pinned to the supporting Bikeshed release in `channels.kdl`,
+and bump `BOILERPLATE_VERSION` in Bikeshed.
+To retire an older channel, remove it from `channels.kdl` and replace its manifest with a stub carrying `sunset="Please upgrade Bikeshed."` (or delete it).
 
 Once that PR is merged, a few minutes later the change will be picked up by [bikeshed-data](https://github.com/tabatkins/bikeshed-data)
 (check the commit log to see it),
