@@ -52,7 +52,7 @@ jobs:
             )
         PY
     - name: Commit manifest back
-      uses: peter-evans/create-pull-request@v5
+      uses: peter-evans/create-pull-request@v8
       with:
         branch: update-manifest
         commit-message: 'chore: Update manifest file. [skip actions]'
