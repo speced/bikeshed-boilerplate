@@ -1,5 +1,5 @@
   <div class="box box--warning">
-    <h2 class="no-num no-toc no-ref" id="cg-kind">This specification is no longer in development and is <a href="https://github.com/w3c/cg-program/blob/main/proposals/spec-lifecycle.md#maturity-stages">unmaintained</a></h2>
+    <h2 class="no-num no-toc no-ref" id="cg-kind">This specification is no longer in development and is <a href="https://incubation.w3.org/specs/about/#activity-signals">unmaintained</a></h2>
     <ul>
       <li><strong>Do not use or reference.</strong></li>
       <li>This specification is not endorsed by W3C.</li>
