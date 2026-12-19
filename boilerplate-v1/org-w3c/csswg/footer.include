@@ -1,5 +1,7 @@
 </main>
 
+<if-wrapper exclude-if="NOTE, WG-NOTE, IG-NOTE, NOTE-ED, NOTE-WD, NOTE-FPWD">
+
 <h2 id="w3c-conformance" class="no-ref no-num">
 Conformance</h2>
 
@@ -173,6 +175,35 @@ Non-experimental implementations</h3>
 
     <p>The specification will remain Candidate Recommendation for at least
     six months.</p>
+</if-wrapper>
+</if-wrapper>
+
+<if-wrapper include-if="NOTE, WG-NOTE, IG-NOTE, NOTE-ED, NOTE-WD, NOTE-FPWD">
+<h2 id="w3c-conventions" class="no-ref no-num">Document conventions</h2>
+
+    <p>Examples in this document are introduced with the words “for example”
+    or are set apart from the normative text
+    with <code>class="example"</code>,
+    like this:
+
+    <div class="example" id="w3c-example">
+        <p>This is an example of an informative example.
+    </div>
+
+    <p>Informative notes begin with the word “Note”
+    and are set apart from the normative text
+    with <code>class="note"</code>,
+    like this:
+
+    <p class="note">Note, this is an informative note.</p>
+
+    <p>Advisements are sections styled to evoke special attention and are
+    set apart from other text with <code>&lt;strong class="advisement"></code>, like
+    this:
+
+    <strong class="advisement">
+        UAs MUST provide an accessible alternative.
+    </strong></p>
 </if-wrapper>
 
 <script src="https://www.w3.org/scripts/TR/2021/fixup.js"></script>
