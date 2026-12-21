@@ -1,4 +1,4 @@
-manifest updated=(date-time)"2026-12-15T16:01:50.469567+00:00" version=1 {
+manifest updated=(date-time)"2026-12-21T01:29:15.155302+00:00" version=1 {
 	file hash="66ed81d72478bc422f9012438ba1fa37" path="doctypes.kdl"
 	file hash="36bd888ea0d70381a0d8819f64556e00" path="default/abstract.include"
 	file hash="2d047e9fbf42b426e281e368cce03989" path="default/bs-extensions.include"
@@ -83,7 +83,7 @@ manifest updated=(date-time)"2026-12-15T16:01:50.469567+00:00" version=1 {
 	file hash="635c8a783e1b1b4831f92078c1d98a82" path="org-w3c/csswg/copyright-DREAM.include"
 	file hash="3fcf1f7845c6a23ca945198f4efe124d" path="org-w3c/csswg/defaults-ED.include"
 	file hash="fae62d2a23e0276ba9712da26f4ffc34" path="org-w3c/csswg/defaults.include"
-	file hash="0dcef32ad657a8b0a37872a05746b3a6" path="org-w3c/csswg/footer.include"
+	file hash="d0a8e53dfe25578893b2ccee9c4adc04" path="org-w3c/csswg/footer.include"
 	file hash="41fafeaa32ce7a15d254ae8bf376277f" path="org-w3c/csswg/status.include"
 	file hash="f578914f4fffa76a5855f8d314e88dd8" path="org-w3c/csswg/warning-not-ready.include"
 	file hash="62f805f404f38b140865043f155cc5c4" path="org-w3c/csswg/warning-obsolete.include"
@@ -110,7 +110,7 @@ manifest updated=(date-time)"2026-12-15T16:01:50.469567+00:00" version=1 {
 	file hash="2e312d3ca9620217c0c8e16b85207603" path="org-w3c/fxtf/defaults-ED.include"
 	file hash="d5fe9d97579619421b836dc72b79f588" path="org-w3c/fxtf/defaults.include"
 	file hash="dccd9c6244ee3c985c89c449ad671e3e" path="org-w3c/fxtf/footer-CR.include"
-	file hash="dfa49afca5ede3c73db4346967364f06" path="org-w3c/fxtf/footer.include"
+	file hash="e9a085322b3dac614dafc0159cd1873d" path="org-w3c/fxtf/footer.include"
 	file hash="03b836af409f655912691fa67f49c0df" path="org-w3c/fxtf/status-CR.include"
 	file hash="b32072226cde875fcb9bc4c9267cc1da" path="org-w3c/fxtf/status-ED.include"
 	file hash="ee81521b7ef0dbfb3049c13ae5c039e9" path="org-w3c/fxtf/status-FPWD.include"
@@ -125,8 +125,7 @@ manifest updated=(date-time)"2026-12-15T16:01:50.469567+00:00" version=1 {
 	file hash="b493b6335dd360cff3ae003199076f2f" path="org-w3c/header.include"
 	file hash="af4f9866231fd3528673f5ce4c9d6893" path="org-w3c/houdini/bs-extensions.include"
 	file hash="25d671cc840baa43a0be681499ef1ca4" path="org-w3c/houdini/defaults.include"
-	file hash="07d8b54e9959209e97be35f1320f33fa" path="org-w3c/houdini/footer-NOTE.include"
-	file hash="dfa49afca5ede3c73db4346967364f06" path="org-w3c/houdini/footer.include"
+	file hash="e9a085322b3dac614dafc0159cd1873d" path="org-w3c/houdini/footer.include"
 	file hash="aef576831041ea09f1152033d4481adf" path="org-w3c/houdini/status.include"
 	file hash="2e9f1f96c0f30b2f44510ea688690320" path="org-w3c/html/status-CR.include"
 	file hash="aa3c0368d656f3d18a8bb6be9b84758c" path="org-w3c/html/status-ED.include"
